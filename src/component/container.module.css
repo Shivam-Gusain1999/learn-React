@@ -1,0 +1,13 @@
+.style-container
+  {
+  border: 2px solid rgb(221, 191, 102);
+  background-color: #481e4c;
+  /* height: 600px; */
+  width: 400px;
+  padding: 20px;
+  box-sizing: border-box;
+  border-radius: 10px; /* Optional: round corners */
+  margin: 50px;
+  
+
+}

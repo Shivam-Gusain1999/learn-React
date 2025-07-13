@@ -1,0 +1,11 @@
+.displayinput {
+  display: block;             /* important for margin auto to work */
+  margin: 10px auto;          /* center horizontally */
+  width: 80%;                 /* fix width for proper centering */
+  font-size: 2rem;
+  padding: 10px;
+  text-align: right;          /* optional: for calculator feel */
+  border-radius: 5px;
+  background-color: rgba(27, 71, 17, 0.381);
+  color: white;
+}

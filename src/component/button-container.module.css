@@ -1,0 +1,55 @@
+/* .buttoncontainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin: 20px auto;
+  padding: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
+.buttons {
+  background: purple;
+  color: white;
+  font-size: 1.5rem;
+  border: none;
+  border-radius: 5px;
+  height: 55px;
+  width: 120px;
+
+
+} */
+
+
+
+.buttoncontainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px; /* spacing between buttons */
+  margin: 5px auto;
+  padding: 10px;
+  width: 100%;
+  max-width: 360px; /* to fit 3 buttons in one row nicely */
+  box-sizing: border-box;
+}
+
+.buttons {
+  background: #5e35b1;
+  color: white;
+  font-size: 1.5rem;
+  border: none;
+  border-radius: 8px;
+  height: 60px;
+  width: 100px;   /* 3 buttons of 100px = 300px + gap = ~360px */
+  cursor: pointer;
+  transition: all 0.2s ease;
+  
+}
+.buttons:hover{
+  background-color: rgb(242, 56, 56);
+}
+
+
